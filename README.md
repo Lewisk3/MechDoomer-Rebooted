@@ -2,6 +2,11 @@
   <img width="1280" height="720" alt="mechdoomer_screeny_alt" src="https://github.com/user-attachments/assets/12d81531-4dc1-4add-b014-b7e33dcbc004" />
 </div>
 
+# Important Disclaimer regarding AI/LLMs #
+This project is entirely human produced, in no way what-so-ever shall you provide this
+mod or any of it's contents into any LLM for the purposes of training and/or making modifications to the project.
+The Doom community values human artistic endeavors, which includes code; there is absolutely no place for AI-produced mods within this community.
+
 ## **Status: Version 1.0 - Available Now**
 #### Currently Available Mechs
 
